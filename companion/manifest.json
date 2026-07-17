@@ -1,0 +1,34 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "ftc-stacklight",
+	"name": "FTC Stacklight",
+	"shortname": "ftcstacklight",
+	"description": "Remote Control for FTC Stacklight",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/maths22/companion-module-ftc-stacklight.git",
+	"bugs": "https://github.com/maths22/companion-module-ftc-stacklight/issues",
+	"maintainers": [
+		{
+			"name": "Jacob Burroughs",
+			"email": "maths22@gmail.com"
+		}
+	],
+	"runtime": {
+		"type": "node22",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../dist/main.js"
+	},
+	"legacyIds": [],
+	"manufacturer": "Jacob Burroughs",
+	"products": ["Stacklight"],
+	"keywords": [],
+	"bonjourQueries": {
+		"host": {
+			"type": "ftc-stacklight",
+			"protocol": "tcp"
+		}
+	}
+}
